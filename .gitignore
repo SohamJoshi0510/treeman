@@ -1,0 +1,60 @@
+# ---------------------------------------
+# Python cache & compiled files
+# ---------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# ---------------------------------------
+# Build & packaging artifacts
+# ---------------------------------------
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# PyInstaller, Nuitka, etc.
+*.spec
+
+# ---------------------------------------
+# Virtual environments
+# ---------------------------------------
+venv/
+.env/
+.env*/
+.venv/
+.python-version
+
+# ---------------------------------------
+# IDE / Editor files
+# ---------------------------------------
+# VS Code
+.vscode/
+# PyCharm / JetBrains
+.idea/
+
+# ---------------------------------------
+# OS / System files
+# ---------------------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------
+# Testing / Coverage
+# ---------------------------------------
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# ---------------------------------------
+# Logs, temporary files
+# ---------------------------------------
+*.log
+*.tmp
+*.bak
